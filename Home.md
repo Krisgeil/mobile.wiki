@@ -1,4 +1,3 @@
 Kris Geil
 
-
-![](https://plus.google.com/photos/100947716263507213337/albums/profile/6238924024509499778)
+![](https://lh3.googleusercontent.com/0WD2ub5AkIMl1A1nuPTHsWan7Gtut4CGcwhWTEiDkt6vdkTKQnAsPS4m2crQSdiDDS25-Iixgg=w3072-h4096-no)
